@@ -1,0 +1,14 @@
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\bin\Debug\net8.0\EnterpriseTaskManagement.Data.deps.json
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\bin\Debug\net8.0\EnterpriseTaskManagement.Data.runtimeconfig.json
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\bin\Debug\net8.0\EnterpriseTaskManagement.Data.dll
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\bin\Debug\net8.0\EnterpriseTaskManagement.Data.pdb
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\obj\Debug\net8.0\EnterpriseTaskManagement.Data.csproj.AssemblyReference.cache
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\obj\Debug\net8.0\EnterpriseTaskManagement.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\obj\Debug\net8.0\EnterpriseTaskManagement.Data.AssemblyInfoInputs.cache
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\obj\Debug\net8.0\EnterpriseTaskManagement.Data.AssemblyInfo.cs
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\obj\Debug\net8.0\EnterpriseTaskManagement.Data.csproj.CoreCompileInputs.cache
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\obj\Debug\net8.0\EnterpriseTaskManagement.Data.dll
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\obj\Debug\net8.0\refint\EnterpriseTaskManagement.Data.dll
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\obj\Debug\net8.0\EnterpriseTaskManagement.Data.pdb
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\obj\Debug\net8.0\EnterpriseTaskManagement.Data.genruntimeconfig.cache
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Data\obj\Debug\net8.0\ref\EnterpriseTaskManagement.Data.dll

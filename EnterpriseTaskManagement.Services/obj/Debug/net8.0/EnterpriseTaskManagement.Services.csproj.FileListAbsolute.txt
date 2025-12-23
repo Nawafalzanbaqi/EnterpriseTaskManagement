@@ -1,0 +1,15 @@
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\bin\Debug\net8.0\EnterpriseTaskManagement.Services.deps.json
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\bin\Debug\net8.0\EnterpriseTaskManagement.Services.dll
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\bin\Debug\net8.0\EnterpriseTaskManagement.Services.pdb
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\bin\Debug\net8.0\EnterpriseTaskManagement.Data.dll
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\bin\Debug\net8.0\EnterpriseTaskManagement.Data.pdb
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\obj\Debug\net8.0\EnterpriseTaskManagement.Services.csproj.AssemblyReference.cache
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\obj\Debug\net8.0\EnterpriseTaskManagement.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\obj\Debug\net8.0\EnterpriseTaskManagement.Services.AssemblyInfoInputs.cache
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\obj\Debug\net8.0\EnterpriseTaskManagement.Services.AssemblyInfo.cs
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\obj\Debug\net8.0\EnterpriseTaskManagement.Services.csproj.CoreCompileInputs.cache
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\obj\Debug\net8.0\Enterpri.273827BB.Up2Date
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\obj\Debug\net8.0\EnterpriseTaskManagement.Services.dll
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\obj\Debug\net8.0\refint\EnterpriseTaskManagement.Services.dll
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\obj\Debug\net8.0\EnterpriseTaskManagement.Services.pdb
+C:\Users\nefo2\OneDrive\Desktop\programm\EnterpriseTaskManagement\EnterpriseTaskManagement.Services\obj\Debug\net8.0\ref\EnterpriseTaskManagement.Services.dll
